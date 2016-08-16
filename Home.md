@@ -6,4 +6,4 @@ To setup and compile the workspace download and run the script
 It creates two workspaces: *underlay_isolated* and *underlay* in a specified directory.
 
 To run an example script in a new deployer run:
-``
+`roslaunch barrett_hand_controller single_hand_optoforce.launch`
