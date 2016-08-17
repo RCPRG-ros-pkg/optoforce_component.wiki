@@ -5,5 +5,14 @@ To setup and compile the workspace download and run the script
 
 It creates two workspaces: *underlay_isolated* and *underlay* in a specified directory.
 
+If needed create the interface:
+
+```
+sudo ip link set can0 type can bitrate 1000000 && ifconfig can0 up
+```
+
 To run an example script in a new deployer run:
-`roslaunch barrett_hand_controller single_hand_optoforce.launch`
+
+```
+roslaunch barrett_hand_controller single_hand_optoforce.launch
+```
